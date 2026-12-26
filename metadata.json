@@ -1,0 +1,6 @@
+{
+  "name": "גל-ישראל",
+  "description": "תחזית גלישה מתקדמת לחופי ישראל עם הצלבת מודלי ים ורוח, דירוג 1–5 כוכבים, מפה אינטראקטיבית, מצלמות חוף, התראות חלון גלישה וסיכום גולשים עם Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
